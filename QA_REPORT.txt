@@ -1,0 +1,36 @@
+MECAVOR SYSTEMS - QA REPORT
+
+Build
+- npm run build: PASS
+- Output: 13 rute + 404
+- Fara dependente externe
+
+Rute HTTP
+- Toate cele 13 rute cerute: HTTP 200
+- Ruta inexistenta: HTTP 404
+
+SEO structural
+- Titluri unice: PASS
+- Meta descriptions: prezente
+- noindex, follow: prezent pe toate paginile
+- structured data pentru business fictiv: absent
+- robots.txt: permite crawl pentru ca meta noindex sa poata fi citit
+
+Continut
+- Proiect concept: prezent global
+- Clienti, fabrici, certificari, testimoniale, echipa, adresa, telefon, premii, metrici fabricate: neincluse
+- Expresii interzise din prompt: absente
+- Em dash: absent
+
+Functional
+- Capability Matrix: filtrare reala in JS
+- Application Explorer: tab-uri interactive
+- RFQ Wizard: 6 pasi, validare, back/next, loading, success, error, atasament local
+- Mobile nav: toggle accesibil
+- prefers-reduced-motion: implementat
+- skip link si focus states: implementate
+- 404 custom: implementat
+
+Responsive
+- CSS are layout-uri distincte pentru desktop, <=1050px, <=780px si <=480px, acoperind 320, 375, 768, 1024 si desktop larg.
+- Inspectia vizuala automata in Chromium headless nu a putut fi finalizata in container deoarece Chromium s-a blocat pe servicii DBus inexistente. Nu este raportata ca PASS vizual.
